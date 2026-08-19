@@ -1,4 +1,4 @@
-const CACHE = 'career-pilot-v1'
+const CACHE = 'career-pilot-v2'
 
 self.addEventListener('install', () => {
   self.skipWaiting()
